@@ -1,0 +1,14 @@
+import axios from "axios";
+const api = axios.create({ baseURL: import.meta.env.VITE_API_URL || "http://localhost:4000/api", timeout: 10000 });
+export const getProducts = async () => (await api.get("/products")).data;
+export const getProduct = async id => (await api.get(`/products/${id}`)).data;
+export const createProduct = async data => (await api.post("/products", data)).data;
+export const updateProduct = async (id, data) => (await api.put(`/products/${id}`, data)).data;
+export const deleteProduct = id => api.delete(`/products/${id}`);
+export const getCategories = async () => (await api.get("/categories")).data;
+export const createCategory = async data => (await api.post("/categories", data)).data;
+export const updateCategory = async (id, data) => (await api.put(`/categories/${id}`, data)).data;
+export const deleteCategory = id => api.delete(`/categories/${id}`);
+export const getInventory = async () => (await api.get("/inventory")).data;
+export const adjustStock = async data => (await api.post("/inventory/adjust", data)).data;
+export default api;

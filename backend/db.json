@@ -1,0 +1,13 @@
+{
+  "products": [
+    { "id": "101", "name": "Wireless Mouse", "sku": "ELE-MOU-001", "categoryId": "1", "description": "Ergonomic wireless mouse with adjustable DPI.", "price": 799, "quantity": 8, "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800", "status": "ACTIVE" },
+    { "id": "102", "name": "Mechanical Keyboard", "sku": "ELE-KEY-002", "categoryId": "1", "description": "Compact mechanical keyboard for productivity.", "price": 2499, "quantity": 24, "image": "https://images.unsplash.com/photo-1585229619255-1b6b7b4f4c7a?w=800", "status": "ACTIVE" },
+    { "id": "103", "name": "Office Chair", "sku": "FUR-CHA-003", "categoryId": "2", "description": "Adjustable chair with breathable mesh back.", "price": 5499, "quantity": 4, "image": "https://images.unsplash.com/photo-1505843490701-5be5d1b3e5a5?w=800", "status": "ACTIVE" }
+  ],
+  "categories": [
+    { "id": "1", "name": "Electronics", "description": "Electronic accessories and devices.", "status": "ACTIVE" },
+    { "id": "2", "name": "Furniture", "description": "Office and home furniture.", "status": "ACTIVE" },
+    { "id": "3", "name": "Stationery", "description": "Office stationery and supplies.", "status": "ACTIVE" }
+  ],
+  "inventory": []
+}

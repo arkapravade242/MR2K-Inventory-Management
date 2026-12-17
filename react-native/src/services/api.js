@@ -1,0 +1,12 @@
+import axios from "axios";
+const api=axios.create({baseURL:process.env.EXPO_PUBLIC_API_URL||"http://10.0.2.2:4000/api",timeout:10000});
+export const products=()=>api.get("/products").then(r=>r.data);
+export const product=id=>api.get(`/products/${id}`).then(r=>r.data);
+export const addProduct=data=>api.post("/products",data).then(r=>r.data);
+export const editProduct=(id,data)=>api.put(`/products/${id}`,data).then(r=>r.data);
+export const removeProduct=id=>api.delete(`/products/${id}`);
+export const categories=()=>api.get("/categories").then(r=>r.data);
+export const addCategory=data=>api.post("/categories",data).then(r=>r.data);
+export const inventory=()=>api.get("/inventory").then(r=>r.data);
+export const adjustStock=data=>api.post("/inventory/adjust",data).then(r=>r.data);
+export const message=e=>e.response?.data?.message||"Something went wrong. Check your API connection.";
